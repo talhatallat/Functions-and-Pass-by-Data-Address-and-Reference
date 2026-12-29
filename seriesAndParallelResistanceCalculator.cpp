@@ -1,10 +1,10 @@
 /* 
-	Filename: FUNCTION AND PASS BY DATA, ADDRESS AND REFRENCE
+	Filename: FUNCTION AND PASS BY DATA, ADDRESS AND REFERENCE
 	Author: Talha Tallat (D18124645)
 	Date Started: 02/10/2019
-	Description: * This program allows user to enter3 resistor valess and calculte and displayes the series and parallel resistance.
-				 * The program includes 3 seprate functions that illustrate pass by data, pass by address and pass by reference.
-				 * Debuging, verifying and validating the application. 
+	Description: * This program allows the user to enter3 resistor values and calculate and display the series and parallel resistance.
+				 * The program includes 3 separate functions that illustrate pass by data, pass by address and pass by reference.
+				 * Debugging, verifying and validating the application. 
 */
 
 #include <stdio.h>
@@ -55,7 +55,7 @@ void main ()
 void explain_program()
 {
 	printf ("\nThis program will ask you to enter three resistor values to\ncalculate series and parallel resistance. ");
-	printf ("\nThe program includes 3 seprate funations for series and\nparallel calculations that show, pass by data, pass by address and\npass by reference.");
+	printf ("\nThe program includes 3 separate functions for series and\nparallel calculations that show pass by data, pass by address and\npass by reference.");
 } // end of the explain_program 
 
 /*--------------------------Get funtion asking user for the vales----------------------------------------*/
